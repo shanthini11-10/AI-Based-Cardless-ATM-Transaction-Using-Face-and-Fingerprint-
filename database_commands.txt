@@ -1,0 +1,20 @@
+sqlite> .schema
+CREATE TABLE atm(
+ name varchar(40),
+ password varchar(20),
+ acc_no integer,
+ type varchar(10),
+ balance integer
+ );
+
+sqlite> SELECT * FROM atm;
+MONISH|12345|7899655|SAVINGS|10000
+PREM|67890|7899656|SAVINGS|10000
+DHAVID|13579|7899657|SAVINGS|10000
+
+
+sqlite> INSERT INTO atm (name,password,acc_no,type,balance)VALUES('RAJ','raj123',786786,'SAVINGS',10000);
+
+sqlite> DELETE FROM atm WHERE name='RAVIVARMAN';
+
+sqlite>.exit
